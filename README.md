@@ -53,6 +53,18 @@ AI researcher and engineer working at the intersection of Agentic AI, Agent Harn
 
 - **OpenAI Codex (Linux sandbox):** documented an Ubuntu AppArmor/Bubblewrap failure with reproducible commands and kernel audit evidence in [openai/codex#29908](https://github.com/openai/codex/issues/29908#issuecomment-6056871870).
 
+### 🤖 Production B2B Data & MCP Actors (Apify Store)
+
+Zero-proxy, official-API Python microservices (~$0.09 compute per 1,000 records) built for AI Agents (MCP), n8n/Make/Zapier pipelines, and B2B revenue teams — full architecture & integration docs in **[`apify-b2b-data-mcp-suite`](https://github.com/tanhaien/apify-b2b-data-mcp-suite)**:
+
+| Actor | Capabilities & Official Sources | Live Store |
+|---|---|:---:|
+| **US Healthcare Providers & Clinics (NPPES + Medicare)** | Cross-joins CMS NPPES v2.1 × CMS Medicare Care Compare (`mj5m-pzi6`) by exact 10-digit NPI: group practice size, hospital affiliation, telehealth, decision makers & 0–100 lead score. | [Run on Apify](https://apify.com/unfeigned_caracal/us-healthcare-npi-provider-lead-finder) |
+| **US Gov Contracts, Bids & Grants** | Unifies SAM.gov active RFPs (zero API key), USAspending.gov prime awards, and Grants.gov open grants into one CRM-ready schema. | [Run on Apify](https://apify.com/unfeigned_caracal/us-gov-contracts-bids-grants-scraper) |
+| **US SEC EDGAR Startup Funding & 8-K Triggers** | Parses raw Form D `primary_doc.xml` for USD funding amounts, execs & HQ + decodes Form 8-K M&A and leadership change triggers. | [Run on Apify](https://apify.com/unfeigned_caracal/sec-edgar-startup-fundraising-triggers) |
+| **B2B Domain Deliverability & Tech Stack Enricher** | Async MX/SPF/DMARC/DKIM/BIMI audit (0–100 score), RDAP domain age, 55+ SaaS & ad-pixel fingerprints, and public contacts. | [Run on Apify](https://apify.com/unfeigned_caracal/b2b-domain-deliverability-enricher) |
+| **B2B KYB & Compliance Validator (VAT, LEI, Domain)** | Official EU VIES VAT validation, Global GLEIF LEI lookup, and TLS/security/GDPR compliance audit (+ native MCP server). | [Run on Apify](https://apify.com/unfeigned_caracal/b2b-kyb-compliance-validator) |
+
 ### 📦 Developer Toolkits & Agent Blueprints
 
 Production-tested playbooks, harnesses, and prompt suites built from daily engineering:
@@ -71,3 +83,4 @@ Production-tested playbooks, harnesses, and prompt suites built from daily engin
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=lc6mGQkAAAAJ&hl=en)
 - 💼 [LinkedIn](https://www.linkedin.com/in/tuan-anh-pham-852bb529b/)
 - 📝 [Portfolio](https://github.com/tanhaien/tuananh-portfolio)
+- 🚀 [Apify Store Profile](https://apify.com/unfeigned_caracal)
