@@ -82,5 +82,6 @@ Production-tested playbooks, harnesses, and prompt suites built from daily engin
 - 📞 0963334684
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=lc6mGQkAAAAJ&hl=en)
 - 💼 [LinkedIn](https://www.linkedin.com/in/tuan-anh-pham-852bb529b/)
-- 📝 [Portfolio](https://github.com/tanhaien/tuananh-portfolio)
+- 📝 [Portfolio](https://professional-portfolio-1-beryl.vercel.app) ([Source](https://github.com/tanhaien/tuananh-portfolio))
+- 📰 [Tech Blog: AI Infra & Edge AI](https://professional-portfolio-1-beryl.vercel.app/blog) ([AI Infra Lab](https://github.com/tanhaien/ai-infra-lab))
 - 🚀 [Apify Store Profile](https://apify.com/unfeigned_caracal)
